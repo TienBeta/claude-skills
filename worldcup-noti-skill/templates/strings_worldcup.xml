@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- User-visible notification channel name (Settings > Apps > Notifications). Localizable. -->
+    <string name="worldcup_channel_name">World Cup Reminders</string>
+</resources>
